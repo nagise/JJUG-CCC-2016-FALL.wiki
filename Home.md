@@ -34,8 +34,8 @@ Eclipse / IntelliJ IDEA / NetBeans のいずれか慣れたものをご用意下
 
 ## スマートフォンを用いる方
 
-ネットワークが必要になります。
-rextesterなどのサイトをご利用下さい。
+ネットワークが使えるスマートフォン、タブレットをお使いの方はrextesterなどのサイトを用いることでJavaのソースコードをコンパイル・実行することができます。
+以下のページにアクセスして動作できるかご確認下さい。
 
 http://rextester.com/l/java_online_compiler
 
